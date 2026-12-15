@@ -27,8 +27,6 @@ body {
     width: 100%;
     margin: 0 auto; 
     background-color: #1a1a1a;
-    /*background: url('../images/body-bg.png') center center / cover no-repeat fixed;
-    min-height: 100vh;*/
     font-size: 1rem;
     color: var(--primary-gray);
     line-height: 1.6;
@@ -41,8 +39,8 @@ body {
     left: 0;
     width: 100vw;
     height: 100vh;
-    object-fit: cover; /* Keeps aspect ratio while filling screen */
-    z-index: -1;      /* Places video behind other elements */
+    object-fit: cover;
+    z-index: -1;
 }
 
 /* Force modern custom cursor rules safely across all interactive containers */
@@ -70,11 +68,7 @@ img, svg, video {
     vertical-align: middle;
 }
 
-/* ==========================================================================
-   2. SYSTEM COMPONENTS & MICRO-INTERACTIONS
-   ========================================================================== */
-
-/* --- Loading Screen Screen Overlay --- */
+/* --- Loading Screen Overlay --- */
 #loading-screen {
     position: fixed;
     top: 0;
@@ -95,16 +89,10 @@ img, svg, video {
     visibility: hidden;
 }
 
-/* Custom SVG Infinite Loader Loop */
-svg.active .svg-elem-1 {
-    stroke-dasharray: 1627.04px;
-    animation: drawAndErase 4s cubic-bezier(0.645, 0.045, 0.355, 1) infinite;
-}
-
-@keyframes drawAndErase {
-    0%   { stroke-dashoffset: 1627.04px; }
-    50%  { stroke-dashoffset: 0px; }
-    100% { stroke-dashoffset: -1627.04px; }
+#preloader-svg {
+    width: 120px;
+    height: 120px;
+    pointer-events: none;
 }
 
 /* --- High Performance Custom Cursor Target --- */
@@ -187,7 +175,6 @@ nav .container {
 
 #logo {
     position: relative;
-    top: 5px;
 }
 
 .name {
@@ -499,35 +486,6 @@ figcaption { font-size: 0.8rem; font-style: italic; padding-top: 8px; letter-spa
 }
 
 .vroozi-image-1 { height: 300px; object-fit: cover; object-position: 0 0; }
-
-/* --- Advanced Design Engineering Layout Components --- */
-
-/* Layer Cake Architecture Component */
-/*.layer-cake-container {
-    position: relative;
-    width: 100%;
-    height: 380px; 
-    margin: 40px auto;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    overflow: visible;
-}
-.layer-cake-container img {
-    position: absolute;
-    width: 100%;
-    height: auto;
-    max-width: 100%;
-    top: 40%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    will-change: transform;
-}*/
-/*.cake-layer-5 { z-index: 5; opacity: 1; }
-.cake-layer-4 { z-index: 4; opacity: 0; }
-.cake-layer-3 { z-index: 3; opacity: 0; }
-.cake-layer-2 { z-index: 2; opacity: 0; }
-.cake-layer-1 { z-index: 1; opacity: 0; }*/
 
 /* Parallax Canvas Component */
 .parallax-window {
